@@ -1,0 +1,32 @@
+# Данные задания
+data/
+
+# Чекпоинты и обученные модели
+encoder_out/
+ranker/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Веса моделей где бы то ни было - модель обучается локально
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Модели из экспериментов
+ranker_*/
+
+# Логи и локальные секреты
+*.log
+.env

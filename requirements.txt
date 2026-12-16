@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126; (sys_platform == "win32" or sys_platform == "linux") and (platform_machine == "AMD64" or platform_machine == "x86_64")
+torch==2.14.1; sys_platform == "darwin" or (platform_machine != "AMD64" and platform_machine != "x86_64")
+
+pandas==2.3.2
+numpy==2.3.3
+transformers==5.19.0
+accelerate==1.16.0
+jupyter==1.1.1
